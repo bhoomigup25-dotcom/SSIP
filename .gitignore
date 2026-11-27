@@ -31,3 +31,35 @@ build/
 
 ### VS Code ###
 .vscode/
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python ML Service
+# ==============================
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ==============================
+# Logs & OS Files
+# ==============================
+
+*.log
+.DS_Store
+Thumbs.db
+# Exclude Python ML Service
+/ml-service/
+
+# Exclude STS compiled output
+/bin/
